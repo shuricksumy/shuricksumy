@@ -49,13 +49,6 @@ schedule so security updates land without a commit.
 | **[MCP-MusicAssistant](https://github.com/shuricksumy/MCP-MusicAssistant)** | An MCP server for Music Assistant — ask for music in a sentence, not an API call. |
 | **[frigate-yard-stats](https://github.com/shuricksumy/frigate-yard-stats)** | Turns Frigate events into readable yard activity and vehicle reports. |
 
-### 🔧 Infrastructure
-
-| Project | |
-| :-- | :-- |
-| **[openvpn-ui](https://github.com/shuricksumy/openvpn-ui)** · **[docker-wgdashboard](https://github.com/shuricksumy/docker-wgdashboard)** | VPN management, containerised. Succeeded by [trapdoor](https://github.com/shuricksumy/trapdoor). |
-| **[wgdashboard-stats](https://github.com/shuricksumy/wgdashboard-stats)** | Per-peer traffic reports for WGDashboard: pick any date range and see who sent and received what, with a daily chart and CSV export. Built on the snapshots WGDashboard already records, read-only. |
-
 ---
 
 <sub>Most of these started because something almost worked and the last 10% was
