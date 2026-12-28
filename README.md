@@ -31,7 +31,7 @@ schedule so security updates land without a commit.
 | **[pipewire-snapclient](https://github.com/shuricksumy/pipewire-snapclient)** | Snapcast client + server on native PipeWire. Bit-perfect, no resampling on the way to the DAC. |
 | **[bluetooth-web-snapclient](https://github.com/shuricksumy/bluetooth-web-snapclient)** | Pair Bluetooth speakers from a browser and run supervised Snapcast players on them. |
 | **[pipewire-squeezelite](https://github.com/shuricksumy/pipewire-squeezelite)** | Squeezelite on PipeWire instead of an ALSA loopback — up to 384 kHz and DSD. |
-| **[ledfx-snapcast-docker](https://github.com/shuricksumy/ledfx-snapcast-docker)** | Snapcast + Squeezelite + LedFx in one image, so WLED strips follow the music. |
+| **[ledfx-snapcast-docker](https://github.com/shuricksumy/ledfx-snapcast-docker)** | Snapcast + Squeezelite + LedFx in one image, so WLED strips follow the music. In Home Assistant, use it with [LedFx's official integration](https://github.com/LedFx/home-assistant-integration). |
 
 ### 🏠 Home Assistant
 
@@ -39,7 +39,6 @@ schedule so security updates land without a commit.
 | :-- | :-- |
 | **[home-assistant-apps](https://github.com/shuricksumy/home-assistant-apps)** | Add-ons that put services running on *other* hardware back in your sidebar, over Ingress. |
 | **[wled-gateway-addon](https://github.com/shuricksumy/wled-gateway-addon)** | One WLED live-preview connection per device, fanned out to unlimited dashboard viewers. |
-| **[hass-ledfx](https://github.com/shuricksumy/hass-ledfx)** | Every LedFx virtual becomes a light, with its effects, presets and colour patterns. Continues [dmamontov/hass-ledfx](https://github.com/dmamontov/hass-ledfx), rewritten for the LedFx 2.x API. |
 
 ### 🤖 LLM tooling
 
